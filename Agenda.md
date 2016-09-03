@@ -8,4 +8,5 @@
 11:30 - 12:30  Building a community
                Lunch
 ````
-...
+
+Implementor reports? V.next initiatives? ...
