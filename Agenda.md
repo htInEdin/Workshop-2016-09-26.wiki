@@ -1,12 +1,14 @@
 # Agenda
 
 ````
-09:00 - 09:30  Registration and light breakfast
-09:30 - 10:00  Welcome and introductions
-10:00 - 11:00  Where are we, where are we going?
+09:00 - 10:00  Registration and light breakfast
+10:00 - 10:30  Welcome and introductions
+10:30 - 11:30  Where are we, where are we going?
                Break
-11:30 - 12:30  Building a community
+12:00 - 13:00  XProc interop
                Lunch
+14:30 - 15:30  Building a community
+
 ````
 
 Implementor reports? V.next initiatives? ...
